@@ -1,0 +1,11 @@
+# Compiled binary
+backprop
+*.o
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~
+
+# macOS metadata
+.DS_Store
