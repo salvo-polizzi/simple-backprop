@@ -4,8 +4,9 @@
 #include <string.h>
 
 /* TODO list
- * Support more complex operations (linear, activations, etc)
  * Build a pool allocator for basic allocations to move away from malloc/free
+ * Implement a CompGraph struct to keep nodes within a well defined graph
+ * Support more complex operations (linear, activations, etc)
  * Support tensor operations
  * Feed the input at a different time from the creation of the node
  * Build a little parser to allow user pass a string of the network architecture
@@ -270,12 +271,6 @@ int main(void) {
 
     backward(sum);
     printCompNode(sum);
-
-    /*
-    float res = sum.forward();
-    sum.backward();
-    sum.printgrad();
-    */
 
     return 0;
 }

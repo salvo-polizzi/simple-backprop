@@ -1,6 +1,6 @@
 # Simple Backpropagation Simulator
 
-This is a tiny side project I'm implementing for learning purposes. The goal here is to catch the basic ideas behind the backpropagation algorithm by implementing it in pure C without any fancy library. As a side not, believe it or not, this was built without AI not because I don't think AI is useful, but because I believe that when you want to learn something building it without the help of AI makes your understanding stronger.
+This is a tiny side project I'm implementing for learning purposes. The goal here is to catch the basic ideas behind the backpropagation algorithm by implementing it in pure C without any fancy library. As a side note, believe it or not, this was built without AI help not because I don't think AI is useful, but because I believe that when you want to learn to implement something, building it from scratch makes your understanding stronger.
 
 ## Main ideas
 
